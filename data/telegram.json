@@ -673,7 +673,7 @@
       "created_by_bot": true,
       "ficha_msg": 125,
       "list_msg": 214,
-      "list_hash": "a0a7dd3ba4711e3ba3b403c256b3187e",
+      "list_hash": "a308f25b59ec62e4bc9bc8c6ad5b98a8",
       "ficha_hash": "d5ce366cc1af52e9c69f7287fb9d43b0",
       "episodes": [
         {
@@ -705,6 +705,12 @@
           "number": 5,
           "msg_id": 1361,
           "url": "https://t.me/c/3974971985/124/1361"
+        },
+        {
+          "season": 1,
+          "number": 6,
+          "msg_id": 1432,
+          "url": "https://t.me/c/3974971985/124/1432"
         }
       ]
     },
@@ -2538,7 +2544,7 @@
       "thread_id": 313,
       "topic_url": "https://t.me/c/3974971985/313",
       "list_msg": 315,
-      "list_hash": "dc6d69e9fc40481710727ae53d5050a7",
+      "list_hash": "d55a7a54dada2b50711b364a02a94a3c",
       "episodes": [
         {
           "season": 1,
@@ -2557,6 +2563,12 @@
           "number": 3,
           "msg_id": 1424,
           "url": "https://t.me/c/3974971985/313/1424"
+        },
+        {
+          "season": 1,
+          "number": 4,
+          "msg_id": 1433,
+          "url": "https://t.me/c/3974971985/313/1433"
         }
       ]
     },
@@ -6154,7 +6166,7 @@
       ]
     }
   },
-  "offset": 259609823,
+  "offset": 259609825,
   "deleted_threads": [
     4,
     33,
