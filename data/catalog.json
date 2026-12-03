@@ -5709,12 +5709,27 @@
       "poster": "pc/img/oxytoxin-poster.jpg",
       "banner": "pc/img/oxytoxin-fondo.jpg",
       "topic_url": "https://t.me/c/3974971985/386",
-      "total_episodes": 1,
+      "total_episodes": 8,
       "episodes": [
         {
           "season": 1,
           "number": 1,
           "telegram_url": "https://t.me/c/3974971985/386/928"
+        },
+        {
+          "season": 1,
+          "number": 2,
+          "telegram_url": "https://t.me/c/3974971985/386/1438"
+        },
+        {
+          "season": 1,
+          "number": 3,
+          "telegram_url": "https://t.me/c/3974971985/386/1439"
+        },
+        {
+          "season": 1,
+          "number": 4,
+          "telegram_url": "https://t.me/c/3974971985/386/1440"
         },
         {
           "season": 1,

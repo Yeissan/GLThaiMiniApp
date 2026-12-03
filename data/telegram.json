@@ -3512,14 +3512,32 @@
       "created_by_bot": true,
       "ficha_msg": 387,
       "list_msg": 388,
-      "list_hash": "55d51c026388b46fde802acff023ffb1",
-      "ficha_hash": "52716443d645e88bfb17cda5dc699804",
+      "list_hash": "a1544802430279fbb60c3ac9fe3e7fe6",
+      "ficha_hash": "8adf53bd732746750aeba086b756d89e",
       "episodes": [
         {
           "season": 1,
           "number": 1,
           "msg_id": 928,
           "url": "https://t.me/c/3974971985/386/928"
+        },
+        {
+          "season": 1,
+          "number": 2,
+          "msg_id": 1438,
+          "url": "https://t.me/c/3974971985/386/1438"
+        },
+        {
+          "season": 1,
+          "number": 3,
+          "msg_id": 1439,
+          "url": "https://t.me/c/3974971985/386/1439"
+        },
+        {
+          "season": 1,
+          "number": 4,
+          "msg_id": 1440,
+          "url": "https://t.me/c/3974971985/386/1440"
         },
         {
           "season": 1,
@@ -6184,7 +6202,7 @@
       ]
     }
   },
-  "offset": 259609830,
+  "offset": 259609833,
   "deleted_threads": [
     4,
     33,
