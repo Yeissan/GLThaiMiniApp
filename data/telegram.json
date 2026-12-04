@@ -2644,7 +2644,7 @@
       "thread_id": 321,
       "topic_url": "https://t.me/c/3974971985/321",
       "list_msg": 323,
-      "list_hash": "51bb12e62f555ce9166ffcbb87e12325",
+      "list_hash": "901ecd65e78955adc134c225d73024dc",
       "episodes": [
         {
           "season": 1,
@@ -2687,6 +2687,12 @@
           "number": 7,
           "msg_id": 1428,
           "url": "https://t.me/c/3974971985/321/1428"
+        },
+        {
+          "season": 1,
+          "number": 8,
+          "msg_id": 1442,
+          "url": "https://t.me/c/3974971985/321/1442"
         }
       ]
     },
@@ -6202,7 +6208,7 @@
       ]
     }
   },
-  "offset": 259609833,
+  "offset": 259609835,
   "deleted_threads": [
     4,
     33,
