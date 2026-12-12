@@ -5008,9 +5008,10 @@
       ],
       "thread_id": 353,
       "oficial": {
-        "name": "Buscar en YouTube",
-        "url": "https://www.youtube.com/results?search_query=My+Lady%E2%80%99s+Bodyguard+EP1",
-        "gratis": true
+        "name": "YouTube Arya Cross",
+        "url": "https://www.youtube.com/playlist?list=PLV6ogRDTVWe4",
+        "gratis": true,
+        "playlist": true
       }
     },
     {
@@ -9716,9 +9717,10 @@
       ],
       "thread_id": 546,
       "oficial": {
-        "name": "Buscar en YouTube",
-        "url": "https://www.youtube.com/results?search_query=You+are+my+star+EP1",
-        "gratis": true
+        "name": "YouTube WOOSUNG",
+        "url": "https://www.youtube.com/channel/UCEOrsZx2jtJMT-RAvTa-fPA/search?query=You%20are%20my%20star",
+        "gratis": true,
+        "playlist": false
       }
     },
     {
