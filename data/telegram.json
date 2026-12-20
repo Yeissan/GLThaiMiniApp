@@ -15,8 +15,8 @@
       "created_by_bot": true,
       "ficha_msg": 93,
       "list_msg": 198,
-      "list_hash": null,
-      "ficha_hash": "7790a6bcb5df50f5d0bafb3dbec0dc89",
+      "list_hash": "30d68cdd04843f6f0718ca3d68c3e50d",
+      "ficha_hash": "51c691e82a0e13384d14f6aa40427080",
       "episodes": [
         {
           "season": 1,
@@ -3548,7 +3548,7 @@
       "created_by_bot": true,
       "ficha_msg": 387,
       "list_msg": 388,
-      "list_hash": null,
+      "list_hash": "1ae9b2f70767828f53ddb9ab0391ea77",
       "ficha_hash": "8adf53bd732746750aeba086b756d89e",
       "episodes": [
         {
@@ -6242,6 +6242,15 @@
           "url": "https://t.me/c/3974971985/554/571"
         }
       ]
+    },
+    "love-bound": {
+      "thread_id": 1451,
+      "topic_url": "https://t.me/c/3974971985/1451",
+      "created_by_bot": true,
+      "ficha_msg": 1452,
+      "ficha_hash": "806fb1017ff8c5ab7f6d961bf0170f15",
+      "list_msg": 1453,
+      "list_hash": "c12bbe4fecb78d1e8bb2ba7a14b5fa05"
     }
   },
   "offset": 259609850,
