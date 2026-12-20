@@ -188,7 +188,8 @@ def read_updates(state, by_thread, by_name):
                         'url': link(thread, m['message_id'])})
             eps.sort(key=lambda e: (e['season'], e['number']))
             total += 1
-            print(f' + {sid}: capítulo {found[1]} (temporada {found[0]})')
+            print(f' + {sid}: capítulo {found[1]} (temporada {found[0]}) '
+                  f'· archivo: {fname!r} · texto: {(m.get("caption") or "")[:80]!r}')
     state['offset'] = offset
     print(f'Capítulos nuevos detectados: {total}')
 

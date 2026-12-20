@@ -10,7 +10,7 @@ on:
       - 'scripts/**'
       - '.github/workflows/actualizar.yml'
   schedule:
-    - cron: '17 */3 * * *'   # cada 3 horas: lee los capítulos nuevos del grupo
+    - cron: '17 * * * *'     # cada hora: lee los capítulos nuevos del grupo (Telegram solo los guarda 24 h)
   workflow_dispatch:          # botón "Run workflow" para hacerlo al momento
 
 permissions:

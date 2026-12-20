@@ -9,7 +9,7 @@ Página "Series" del bot de Telegram (catálogo neón) y programa que mantiene l
 3. GitHub hace el resto solo (pestaña **Actions → Actualizar catálogo y temas de Telegram**):
    - genera `data/catalog.json` (lo que ve la página);
    - crea en el grupo un tema para cada serie que no lo tenga, con su ficha;
-   - fija en cada tema la lista de capítulos y la actualiza cada 3 horas
+   - fija en cada tema la lista de capítulos y la actualiza cada hora
      cuando se suben capítulos nuevos al tema.
 
 Para hacerlo al momento: **Actions → Actualizar catálogo y temas de Telegram → Run workflow**.

@@ -19,7 +19,8 @@ TG = ROOT / 'data' / 'telegram.json'
 OUT = ROOT / 'data' / 'catalog.json'
 OFICIAL = ROOT / 'data' / 'oficial.json'   # enlaces exactos puestos a mano (tienen prioridad)
 PLAYLISTS = ROOT / 'data' / 'playlists.json'
-ESTADO = ROOT / 'data' / 'estado.json'   # estado puesto a mano: {"id-serie": "Finalizada"}   # playlists oficiales encontradas en YouTube
+ESTADO = ROOT / 'data' / 'estado.json'     # estado puesto a mano: {"id-serie": "Finalizada"}
+TITULOS = ROOT / 'data' / 'titulos.json'   # títulos corregidos a mano: {"id-serie": "Título bueno"}
 
 THAI = re.compile(r'[฀-๿]+')
 GENRES = {
@@ -172,7 +173,7 @@ def from_folder(folder):
     banner = first_image(folder, ['backdrop.jpg', 'fanart.jpg', 'banner.jpg', 'backdrop.png',
                                   'fanart.png', 'backdrop.webp', 'fanart.webp']) or poster
     return {
-        'id': serie.get('id') or make_id(title),
+        'id': serie.get('id') or make_id(title) or make_id(en) or make_id(folder.name),
         'title': title,
         'title_en': en,
         'originaltitle': txt(root, 'originaltitle'),
@@ -203,8 +204,10 @@ def from_pc(item):
         total += int(t.get('total') or 0)
     def img(p):
         return ('pc/' + p) if p and (ROOT / 'pc' / p).exists() else ''
+    # Si el título no tiene letras latinas (chino, japonés…), el id sale del título en inglés
+    sid = make_id(title) or make_id(item.get('title_en')) or make_id(strip_year(item.get('folder')))
     return {
-        'id': make_id(title),
+        'id': sid,
         'title': title,
         'title_en': item.get('title_en') or no_thai(strip_year(item.get('folder'))),
         'originaltitle': item.get('orig') or '',
@@ -289,8 +292,11 @@ def main():
     manual = load_json(OFICIAL, {})
     pls = load_json(PLAYLISTS, {})
     estados = load_json(ESTADO, {})
+    titulos = load_json(TITULOS, {})
     out = []
     for s in sorted(items.values(), key=lambda x: x['title'].lower()):
+        if titulos.get(s['id']):
+            s['title'] = titulos[s['id']]
         s['genres'] = genres_es(s['genres'])
         s['status'] = STATUS.get((s['status'] or '').lower(), s['status'] or '')
         if estados.get(s['id']):

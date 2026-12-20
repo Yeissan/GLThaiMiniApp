@@ -129,7 +129,7 @@
     },
     {
       "id": "24-horus-love",
-      "title": "24 Horus Love",
+      "title": "24 Hour Love",
       "title_en": "24 Hour Love",
       "originaltitle": "สัญญารัก 24 ชั่วโมง",
       "year": "2024",
@@ -161,11 +161,7 @@
       "episodes": [
         {
           "season": 1,
-          "number": 1
-        },
-        {
-          "season": 1,
-          "number": 24,
+          "number": 1,
           "telegram_url": "https://t.me/c/3974971985/92/1356"
         }
       ],
@@ -5772,11 +5768,6 @@
           "season": 1,
           "number": 6,
           "telegram_url": "https://t.me/c/3974971985/386/1447"
-        },
-        {
-          "season": 1,
-          "number": 10,
-          "telegram_url": "https://t.me/c/3974971985/386/1423"
         }
       ],
       "thread_id": 386,
@@ -9976,6 +9967,37 @@
         }
       ],
       "thread_id": 554,
+      "oficial": null
+    },
+    {
+      "id": "love-bound",
+      "title": "Love Bound",
+      "title_en": "Love Bound",
+      "originaltitle": "Love Bond",
+      "year": "2005",
+      "rating": "5",
+      "plot": "",
+      "runtime": "45",
+      "status": "En emisión",
+      "genres": [
+        "Drama",
+        "GL"
+      ],
+      "studios": [
+        "TVB Jade"
+      ],
+      "cast": [],
+      "poster": "pc/img/serie-679bf5af-poster.jpg",
+      "banner": "pc/img/serie-679bf5af-fondo.jpg",
+      "topic_url": "",
+      "total_episodes": 1,
+      "episodes": [
+        {
+          "season": 1,
+          "number": 1
+        }
+      ],
+      "thread_id": null,
       "oficial": null
     }
   ]

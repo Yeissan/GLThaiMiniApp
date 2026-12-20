@@ -15,12 +15,12 @@
       "created_by_bot": true,
       "ficha_msg": 93,
       "list_msg": 198,
-      "list_hash": "a655e9edfb1006189732d3f1ee2b9f39",
+      "list_hash": null,
       "ficha_hash": "7790a6bcb5df50f5d0bafb3dbec0dc89",
       "episodes": [
         {
           "season": 1,
-          "number": 24,
+          "number": 1,
           "msg_id": 1356,
           "url": "https://t.me/c/3974971985/92/1356"
         }
@@ -3548,7 +3548,7 @@
       "created_by_bot": true,
       "ficha_msg": 387,
       "list_msg": 388,
-      "list_hash": "e77897f403788a145a3541cea34ab666",
+      "list_hash": null,
       "ficha_hash": "8adf53bd732746750aeba086b756d89e",
       "episodes": [
         {
@@ -3586,12 +3586,6 @@
           "number": 6,
           "msg_id": 1447,
           "url": "https://t.me/c/3974971985/386/1447"
-        },
-        {
-          "season": 1,
-          "number": 10,
-          "msg_id": 1423,
-          "url": "https://t.me/c/3974971985/386/1423"
         }
       ]
     },
